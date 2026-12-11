@@ -1,12 +1,12 @@
 # MOTIS LeadFlow
 
-An AI-assisted lead management and customer enquiry platform, developed for a Nigerian manufacturing business context (Motis Industries Limited — paints, coatings, and industrial chemicals).
+An AI-assisted lead management and customer enquiry platform developed for MOTIS Industries Limited, an established Nigerian manufacturer in the paint and allied chemical manufacturing industry.
 
 ---
 
 ## Project Overview
 
-MOTIS LeadFlow is a web-based system that connects a customer-facing enquiry experience with an internal sales workflow. It was built for a small manufacturing business whose product enquiries previously arrived through informal channels with no central record, no shared status tracking, and no structured context for follow-up.
+MOTIS LeadFlow is a web-based system that connects customer-facing enquiry experiences with an internal sales workflow. It was developed in the context of MOTIS Industries Limited's established manufacturing operations to provide a more structured way to capture product enquiries, maintain centralised customer records, track enquiry progress, and support informed sales follow-up. The project addresses a practical operational challenge: product enquiries can arrive through different channels, making it harder to maintain a consistent record, track follow-up status, and preserve the context needed for subsequent customer interactions.
 
 The system has three connected parts:
 
@@ -18,13 +18,13 @@ The project is a practical business system first: AI is applied where it genuine
 
 ## Business Problem
 
-The operational problem the project addresses is familiar to many small manufacturers:
+The project addresses an operational challenge common to manufacturing and other customer-facing businesses: managing product enquiries across different channels while maintaining consistent records and follow-up.
 
-- Enquiries arrive through ad-hoc channels and are easy to lose or forget.
-- There is no central record of who enquired, what they asked for, or what happened next.
-- Follow-up depends on individual memory rather than a shared pipeline.
-- Staff reviewing an enquiry lack a structured summary of what is known, what is missing, and what to ask next.
-- Sales staff repeatedly draft similar follow-up messages by hand.
+- Enquiries received through different channels can be difficult to track consistently.
+- Customer and product-enquiry information can become fragmented, making it harder to maintain a central view of each interaction.
+- Without shared status tracking, follow-up can become dependent on individual memory rather than a visible pipeline.
+- Staff reviewing an enquiry may lack a structured summary of what is known, what is missing, and what to ask next.
+- Sales staff may need to prepare similar follow-up messages repeatedly.
 
 The system digitises this workflow: enquiries arrive through a structured web form, are stored centrally in PostgreSQL, and flow into a CRM where status can be tracked from `new` through to `won` or `lost`. The AI components reduce repetitive work — answering common customer questions publicly, and giving internal staff a structured first-pass review and editable response draft for each lead.
 
@@ -97,7 +97,7 @@ This is a deliberately conservative approach: pricing is treated as observed bus
 - Generic client-facing error messages with server-side logging of details
 - Legacy public backup/demo HTML files moved out of the deploy path into `archive/`
 
-This is a hardened small system, not a formally audited one; no penetration-testing or certification claims are made.
+This is a security-conscious application, not a formally audited system; no penetration-testing or certification claims are made.
 
 ## Data and Database Design
 
@@ -260,7 +260,7 @@ Labelled as future work, not current capabilities:
 
 ## Project Context / Portfolio Note
 
-This project was developed as a practical exploration of how data, AI, and software engineering can be applied to business operations in a manufacturing context. The work involved identifying a real business workflow (enquiry handling and sales follow-up), translating it into a software system, integrating AI where it provides useful assistance rather than novelty, applying security and data controls appropriate to a small business, and designing the whole system around human decision-making. The implementation evolved iteratively — including deliberate removal of earlier theatrical UI language, unsupported specification claims, and any coupling between sales outcomes and production authority — which reflects the engineering judgement the project was intended to exercise.
+This project was developed as a practical exploration of how data, AI, and software engineering can be applied to business operations in a manufacturing context. The work involved identifying a real business workflow (enquiry handling and sales follow-up), translating it into a software system, integrating AI where it provides useful assistance rather than novelty, applying security and data controls suited to the project's operational scope, and designing the whole system around human decision-making. The implementation evolved iteratively — including deliberate removal of earlier theatrical UI language, unsupported specification claims, and any coupling between sales outcomes and production authority — which reflects the engineering judgement the project was intended to exercise.
 
 ## License
 
